@@ -1,0 +1,23 @@
+name: Request a correction / 事实纠错
+description: Correct a record using verifiable evidence
+title: "[Correction] "
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Record ID / 记录编号
+      placeholder: FC-001
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Incorrect information and proposed correction / 错误与建议修改
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting public sources / 证据链接
+    validations:
+      required: true

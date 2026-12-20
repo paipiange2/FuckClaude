@@ -1,5 +1,7 @@
 # FuckClaude
 
+![讨 Claude 贼檄文 — 国风水墨海报](assets/claude-manifesto.png)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > Claude 很强，但不代表 Claude 永远正确。

@@ -1,5 +1,7 @@
 # FuckClaude
 
+![FuckClaude manifesto poster in traditional Chinese ink-painting style](assets/claude-manifesto.png)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > Claude is powerful. That does not make Claude infallible.

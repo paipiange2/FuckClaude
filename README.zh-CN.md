@@ -8,6 +8,8 @@
 
 **中文** · [English](README.md)
 
+🤝 **支持 MITNC 项目：** [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc)
+
 一个独立、基于公开证据的 Claude、Claude Code 与 Anthropic 事故和争议档案。记录错误、影响、修复情况以及证据边界，帮助开发者判断 AI Agent 的实际风险。
 
 **更新日期：2026-12-20 · 首批 11 条记录**

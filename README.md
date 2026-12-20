@@ -8,6 +8,8 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
+🤝 **Support the MITNC project:** [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)
+
 An independent, evidence-based archive of failures, incidents, and controversies involving Claude, Claude Code, and Anthropic. We record what happened, what was affected, and what the evidence actually supports.
 
 **Updated: December 20, 2026 · 11 initial records**

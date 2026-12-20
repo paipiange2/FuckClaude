@@ -1,0 +1,42 @@
+name: Report an incident / 提交事件
+description: Submit a documented Claude, Claude Code, or Anthropic incident
+title: "[Incident] "
+body:
+  - type: input
+    id: date
+    attributes:
+      label: Date / 日期
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Evidence category / 类型
+      options:
+        - Real-world incident
+        - Engineering or product failure
+        - Official disclosure
+        - Safety evaluation
+        - Community response
+    validations:
+      required: true
+  - type: textarea
+    id: facts
+    attributes:
+      label: What happened? / 发生了什么？
+      description: Separate facts, reported claims, and opinions.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public source URLs / 公开来源
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Evidence limitations and mitigation / 证据边界与修复情况
+    validations:
+      required: true

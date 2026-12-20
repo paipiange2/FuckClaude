@@ -2,7 +2,7 @@
 
 ![讨 Claude 贼檄文 — 国风水墨海报](assets/claude-manifesto.png)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 > Claude 很强，但不代表 Claude 永远正确。
 
@@ -241,7 +241,7 @@ Anthropic 律师承认，在版权诉讼中使用 Claude 处理引用格式，�
 
 该项目在 MIT 风格许可基础上排除 Anthropic 及其相关实体，表达对 AI 实验室限制公众研发、同时保留内部研究能力的不满。其背景是 Anthropic 2026 年 12 月 18 日宣布将在下一款 Opus 模型中限制大语言模型预训练研究，并限制公开模型在特定 AI 研发领域的能力提升；公司称这是为了安全，且内部研究模型不受这些限制。
 
-MITNC 属于自定义的源代码可获得型许可，而非标准 MIT 或 OSI 认可的开源协议。本档案采用标准 MIT 协议。此处仅介绍和链接 MITNC 社区项目，并不采用其限制条款。
+MITNC 属于自定义的源代码可获得型许可，而非标准 MIT 或 OSI 认可的开源协议。本档案现采用 MITNC-1.0；对于协议第 2 节定义的被排除主体及用途，不授予相关许可权利。
 
 - [MITNC 项目说明](https://github.com/the-shop/mitnc)
 - [MITNC 许可原文](https://github.com/the-shop/mitnc/blob/main/LICENSE)
@@ -261,6 +261,6 @@ MITNC 属于自定义的源代码可获得型许可，而非标准 MIT 或 OSI �
 
 ## 许可协议
 
-本仓库原创文档采用 [MIT License](LICENSE)，链接的第三方资料仍适用其各自权利和条款。
+本仓库原创内容现采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，须遵守协议的条款及排除规则。此前已分发的旧版本仍适用其原协议条款；链接的第三方资料仍适用其各自权利和条款。
 
 **声明：** 本档案与 Anthropic 无关联，商标归各自权利人所有。

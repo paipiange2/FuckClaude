@@ -2,7 +2,7 @@
 
 ![FuckClaude manifesto poster in traditional Chinese ink-painting style](assets/claude-manifesto.png)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 > Claude is powerful. That does not make Claude infallible.
 
@@ -247,7 +247,7 @@ Original project: [the-shop/mitnc](https://github.com/the-shop/mitnc) · Related
 
 MITNC is a community-created license with MIT-style permissions that explicitly excludes Anthropic and related entities. Its authors present it as a response to Anthropic’s December 18, 2026 decision to restrict LLM pretraining research in the next Opus model and limit improvement in targeted AI R&D capabilities of publicly released models, while exempting its internal research models. Anthropic describes those limits as safety measures.
 
-MITNC is a custom source-available license, not standard MIT and not an OSI-approved open-source license. This archive uses the standard MIT License; MITNC is listed solely as a related community project.
+MITNC is a custom source-available license, not standard MIT and not an OSI-approved open-source license. This archive adopts MITNC-1.0; Anthropic and the related excluded parties and uses defined in Section 2 are not granted rights under the new license.
 
 - [MITNC project](https://github.com/the-shop/mitnc)
 - [MITNC license text](https://github.com/the-shop/mitnc/blob/main/LICENSE)
@@ -267,6 +267,6 @@ Evidence-based reports, corrections, and updates are welcome. Read [CONTRIBUTING
 
 ## License
 
-This repository’s original documentation is distributed under the [MIT License](LICENSE). Linked articles and third-party materials remain subject to their respective rights and terms.
+This repository’s original material is distributed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), subject to its terms and exclusions. Previously distributed revisions remain subject to their earlier license terms. Linked articles and third-party materials remain subject to their respective rights and terms.
 
 **Disclaimer:** This archive is independent and is not affiliated with Anthropic. Trademarks belong to their respective owners.
